@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>LUBU Calm Care | Premium Caregiver Services Kingston Ontario</title>
+<meta name="description" content="Premium companion care and specialized support for seniors, adults with disabilities, and individuals in recovery. Serving Kingston, Ontario. Call 613-777-7858."/>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --sage:     #4A6B4E;
+  --sage-mid: #7A9E7E;
+  --sage-lt:  #C2D9C4;
+  --clay:     #C17B52;
+  --clay-lt:  #E8C4A8;
+  --cream:    #F9F5EF;
+  --white:    #FDFAF6;
+  --charcoal: #2C2C2C;
+  --grey:     #6B6B6B;
+  --lgrey:    #D8D3CC;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--charcoal);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sans { font-family: Arial, Helvetica, sans-serif; }
+
+/* ── NAV ── */
+nav {
+  background: var(--sage);
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+}
+
+.nav-brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 3px;
+}
+
+.nav-brand span {
+  font-style: italic;
+  font-weight: normal;
+  color: var(--clay-lt);
+  font-size: 13px;
+  letter-spacing: 5px;
+  display: block;
+  margin-top: -2px;
+}
+
+.nav-cta {
+  background: var(--clay);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* ── HERO ── */
+.hero {
+  background: var(--sage);
+  padding: 72px 32px 64px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -80px; right: -80px;
+  width: 320px; height: 320px;
+  border-radius: 50%;
+  background: rgba(193,123,82,0.15);
+  pointer-events: none;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -60px; left: -60px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.04);
+  pointer-events: none;
+}
+
+.hero-inner { position: relative; z-index: 2; max-width: 700px; margin: 0 auto; }
+
+.hero-badge {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 5px 14px;
+  display: inline-block;
+  margin-bottom: 28px;
+}
+
+.hero-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 20px;
+}
+
+.hero-brand {
+  font-size: clamp(48px, 10vw, 72px);
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 8px;
+  line-height: 1;
+}
+
+.hero-calm {
+  font-size: clamp(16px, 4vw, 22px);
+  font-style: italic;
+  color: var(--clay-lt);
+  letter-spacing: 10px;
+  font-weight: normal;
+}
+
+.hero-tagline {
+  font-size: clamp(14px, 3vw, 17px);
+  font-style: italic;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 24px;
+}
+
+.hero-headline {
+  font-size: clamp(22px, 5vw, 34px);
+  color: #fff;
+  line-height: 1.25;
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.hero-headline em { color: var(--clay-lt); font-style: italic; }
+
+.hero-sub {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(13px, 2.5vw, 15px);
+  color: rgba(255,255,255,0.65);
+  line-height: 1.75;
+  margin-bottom: 36px;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: var(--clay);
+  color: #fff;
+  text-decoration: none;
+  padding: 16px 32px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #fff;
+  text-decoration: none;
+  padding: 15px 32px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255,255,255,0.35);
+  display: inline-block;
+}
+
+/* ── CLAY STRIP ── */
+.clay-strip {
+  background: var(--clay);
+  padding: 14px 32px;
+  text-align: center;
+}
+
+.clay-strip p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  color: rgba(255,255,255,0.9);
+  letter-spacing: 0.08em;
+}
+
+/* ── SECTIONS ── */
+section { padding: 64px 32px; max-width: 860px; margin: 0 auto; }
+
+.section-eyebrow {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--clay);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.section-heading {
+  font-size: clamp(26px, 5vw, 38px);
+  font-weight: normal;
+  color: var(--charcoal);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.section-heading em { font-style: italic; color: var(--sage); }
+
+.section-body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: var(--grey);
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+/* ── ABOUT ── */
+.about-section {
+  background: var(--white);
+  padding: 64px 0;
+}
+
+.about-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about-creds {
+  background: var(--sage);
+  padding: 36px 32px;
+}
+
+.cred-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.cred-row:last-child { border-bottom: none; }
+
+.cred-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--clay-lt);
+  flex-shrink: 0;
+}
+
+.cred-text {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  color: rgba(255,255,255,0.8);
+}
+
+.cred-text strong {
+  color: #fff;
+  display: block;
+  font-size: 13px;
+  margin-bottom: 1px;
+}
+
+/* ── SERVICES ── */
+.services-section { background: var(--cream); padding: 64px 0; }
+
+.services-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 40px;
+}
+
+.svc-card {
+  background: var(--sage);
+  padding: 36px 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+.svc-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--clay);
+}
+
+.svc-icon { font-size: 28px; margin-bottom: 16px; display: block; }
+
+.svc-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.svc-desc {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.svc-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.svc-list li {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10.5px;
+  color: rgba(255,255,255,0.5);
+  padding-left: 12px;
+  position: relative;
+  line-height: 1.5;
+}
+
+.svc-list li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--clay-lt);
+  opacity: 0.7;
+}
+
+/* ── WHO WE SERVE ── */
+.who-section { background: var(--white); padding: 64px 0; }
+
+.who-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.who-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.who-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--cream);
+  border-left: 3px solid var(--sage);
+}
+
+.who-icon { font-size: 22px; flex-shrink: 0; }
+
+.who-title {
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--charcoal);
+  margin-bottom: 3px;
+}
+
+.who-text {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  color: var(--grey);
+  line-height: 1.6;
+}
+
+.who-right {
+  padding-top: 32px;
+}
+
+.promise-box {
+  background: var(--sage);
+  padding: 28px 24px;
+}
+
+.promise-label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--clay-lt);
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.promise-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.promise-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11.5px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.5;
+}
+
+.promise-list li::before {
+  content: '✓';
+  color: var(--clay-lt);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── HOW IT WORKS ── */
+.process-section {
+  background: var(--charcoal);
+  padding: 64px 0;
+}
+
+.process-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.process-inner .section-eyebrow { color: var(--clay-lt); }
+.process-inner .section-heading { color: #fff; }
+.process-inner .section-heading em { color: var(--clay-lt); }
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.step { text-align: center; }
+
+.step-num {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  font-size: 20px;
+  font-style: italic;
+  color: var(--clay-lt);
+}
+
+.step-title {
+  font-size: 15px;
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.step-text {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10.5px;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.65;
+}
+
+/* ── CONTACT ── */
+.contact-section { background: var(--cream); padding: 64px 0; }
+
+.contact-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.contact-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--clay);
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.contact-label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 2px;
+}
+
+.contact-val {
+  font-size: 15px;
+  color: var(--charcoal);
+  font-weight: normal;
+}
+
+.contact-cta-box {
+  background: var(--sage);
+  padding: 36px 32px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-cta-box::before {
+  content: 'LUBU';
+  position: absolute;
+  bottom: -16px; right: -8px;
+  font-size: 80px;
+  font-weight: bold;
+  color: rgba(255,255,255,0.04);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.cta-eyebrow {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--clay-lt);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.cta-heading {
+  font-size: 26px;
+  color: #fff;
+  font-weight: normal;
+  font-style: italic;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+.cta-sub {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 24px;
+}
+
+.cta-number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+  display: block;
+  text-decoration: none;
+}
+
+.cta-email {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  color: rgba(255,255,255,0.55);
+  display: block;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  background: var(--clay);
+  color: #fff;
+  text-decoration: none;
+  padding: 14px 28px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--charcoal);
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-brand {
+  font-size: 16px;
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 3px;
+}
+
+.footer-note {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  color: rgba(255,255,255,0.2);
+  letter-spacing: 0.05em;
+  text-align: right;
+}
+
+/* ── MOBILE ── */
+@media (max-width: 640px) {
+  .about-inner,
+  .who-inner,
+  .contact-inner { grid-template-columns: 1fr; gap: 32px; }
+
+  .services-grid { grid-template-columns: 1fr; }
+
+  .steps { grid-template-columns: 1fr 1fr; }
+
+  nav { padding: 14px 20px; }
+
+  .hero { padding: 52px 20px 48px; }
+
+  section { padding: 48px 20px; }
+
+  footer { flex-direction: column; align-items: flex-start; }
+  .footer-note { text-align: left; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">LUBU<span>Calm Care</span></div>
+  <a href="tel:6137777858" class="nav-cta">Call 613-777-7858</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Kingston, Ontario · Premium Private Care</div>
+    <div class="hero-logo">
+      <svg width="48" height="58" viewBox="0 0 92 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M46 4C46 4 72 18 72 46C72 68 58 80 46 82C34 80 20 68 20 46C20 18 46 4 46 4Z" fill="rgba(255,255,255,0.08)"/>
+        <path d="M46 14C46 14 64 26 64 46C64 62 55 71 46 73C37 71 28 62 28 46C28 26 46 14 46 14Z" fill="rgba(255,255,255,0.16)"/>
+        <line x1="46" y1="73" x2="46" y2="92" stroke="rgba(255,255,255,0.35)" stroke-width="2.5"/>
+        <path d="M31 46L37 46L40 38L43 56L47 42L50 50L53 46L61 46" stroke="#E8C4A8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+      <div class="hero-brand">LUBU</div>
+      <div class="hero-calm">Calm Care</div>
+    </div>
+    <div class="hero-tagline">Where calm lives, care follows.</div>
+    <div class="hero-headline">Premium care for the people<br/>you love <em>most.</em></div>
+    <p class="hero-sub">Premium companion care and specialized support for seniors, adults with disabilities, and individuals in recovery — in the comfort of home.</p>
+    <div class="hero-btns">
+      <a href="tel:6137777858" class="btn-primary">Call 613-777-7858</a>
+      <a href="mailto:LubuCalmCare@gmail.com" class="btn-secondary">Email Us</a>
+    </div>
+  </div>
+</div>
+
+<!-- CLAY STRIP -->
+<div class="clay-strip">
+  <p>Seniors &nbsp;·&nbsp; Adults with Disabilities &nbsp;·&nbsp; Individuals in Recovery &nbsp;·&nbsp; Family Respite &nbsp;·&nbsp; Free Consultation Available</p>
+</div>
+
+<!-- ABOUT -->
+<div class="about-section">
+  <div class="about-inner">
+    <div>
+      <div class="section-eyebrow">About LUBU Calm Care</div>
+      <div class="section-heading">Not an agency.<br/><em>Your caregiver.</em></div>
+      <p class="section-body">My name is Henrietta Aluko. I am a certified caregiver based in Kingston, Ontario — DSW diploma and PSW certified — and the founder of LUBU Calm Care.</p>
+      <p class="section-body">I offer premium, one-on-one companion care and specialized support delivered with professionalism, warmth, and genuine investment in your loved one's wellbeing. No rotating staff. No agency markup. Just consistent, expert care built entirely around your routine.</p>
+      <p class="section-body">LUBU Calm Care is a registered sole proprietorship and fully business insured.</p>
+    </div>
+    <div>
+      <div class="about-creds">
+        <div class="cred-row">
+          <div class="cred-dot"></div>
+          <div class="cred-text"><strong>DSW Diploma</strong>Developmental Services Worker</div>
+        </div>
+        <div class="cred-row">
+          <div class="cred-dot"></div>
+          <div class="cred-text"><strong>PSW Certified</strong>Personal Support Worker</div>
+        </div>
+        <div class="cred-row">
+          <div class="cred-dot"></div>
+          <div class="cred-text"><strong>Registered Business</strong>Ontario Sole Proprietorship</div>
+        </div>
+        <div class="cred-row">
+          <div class="cred-dot"></div>
+          <div class="cred-text"><strong>Fully Insured</strong>Business Liability Coverage</div>
+        </div>
+        <div class="cred-row">
+          <div class="cred-dot"></div>
+          <div class="cred-text"><strong>Kingston, Ontario</strong>& Surrounding Areas</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<div class="services-section">
+  <div class="services-inner">
+    <div class="section-eyebrow">What We Offer</div>
+    <div class="section-heading">Our <em>Services.</em></div>
+    <div class="services-grid">
+      <div class="svc-card">
+        <span class="svc-icon">🌿</span>
+        <div class="svc-title">Premium Companion Care</div>
+        <p class="svc-desc">Rich, consistent companionship that nurtures emotional wellbeing, independence, and a life fully lived.</p>
+        <ul class="svc-list">
+          <li>Meaningful conversation & engagement</li>
+          <li>Appointments, outings & errands</li>
+          <li>Cognitive stimulation — reading, games</li>
+          <li>Meal preparation & household support</li>
+          <li>Technology & communication assistance</li>
+          <li>Wellness check-ins & daily coordination</li>
+        </ul>
+      </div>
+      <div class="svc-card">
+        <span class="svc-icon">🤲</span>
+        <div class="svc-title">Specialized Support</div>
+        <p class="svc-desc">Expert, behaviour-informed care for complex needs — delivered by a credentialed professional.</p>
+        <ul class="svc-list">
+          <li>Seniors aging in place — safety & dignity</li>
+          <li>Adults with physical & developmental disabilities</li>
+          <li>Individuals in addiction or mental health recovery</li>
+          <li>Post-hospital & surgical transition support</li>
+          <li>Trauma-aware & behaviour-informed care</li>
+          <li>Overnight care available</li>
+        </ul>
+      </div>
+      <div class="svc-card">
+        <span class="svc-icon">🕊️</span>
+        <div class="svc-title">Family Respite</div>
+        <p class="svc-desc">Reliable, scheduled relief for family caregivers — so you can rest knowing your loved one is in expert hands.</p>
+        <ul class="svc-list">
+          <li>Scheduled relief for family carers</li>
+          <li>Flexible hours — days & evenings</li>
+          <li>Short-term & ongoing bookings</li>
+          <li>Peace of mind for the whole family</li>
+          <li>Open communication with family members</li>
+          <li>References available on request</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHO WE SERVE -->
+<div class="who-section">
+  <div class="who-inner">
+    <div>
+      <div class="section-eyebrow">Who We Support</div>
+      <div class="section-heading">Care for every <em>season of life.</em></div>
+      <div class="who-cards">
+        <div class="who-card">
+          <div class="who-icon">🧓</div>
+          <div>
+            <div class="who-title">Seniors & Older Adults</div>
+            <div class="who-text">Aging in place with dignity, safety, and quality of life preserved at home — on your terms.</div>
+          </div>
+        </div>
+        <div class="who-card">
+          <div class="who-icon">🌱</div>
+          <div>
+            <div class="who-title">Adults with Disabilities</div>
+            <div class="who-text">Empowering, individualised support that honours autonomy and promotes independence.</div>
+          </div>
+        </div>
+        <div class="who-card">
+          <div class="who-icon">🕊️</div>
+          <div>
+            <div class="who-title">Individuals in Recovery</div>
+            <div class="who-text">Compassionate, non-judgmental companionship and structure during recovery journeys.</div>
+          </div>
+        </div>
+        <div class="who-card">
+          <div class="who-icon">💛</div>
+          <div>
+            <div class="who-title">Family Caregivers</div>
+            <div class="who-text">Scheduled respite so you can rest and recharge without worry or guilt.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="who-right">
+      <div class="promise-box">
+        <div class="promise-label">Our Promise to You</div>
+        <ul class="promise-list">
+          <li>DSW & PSW certified — highly qualified</li>
+          <li>One consistent caregiver — no rotating staff</li>
+          <li>Fully registered & business insured</li>
+          <li>Care built around your routine</li>
+          <li>Trauma-aware & behaviour-informed</li>
+          <li>Flexible hours · 7 days a week</li>
+          <li>Open communication with families</li>
+          <li>References available on request</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<div class="process-section">
+  <div class="process-inner">
+    <div class="section-eyebrow">How It Works</div>
+    <div class="section-heading">Simple. <em>Seamless.</em></div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-title">Free Consultation</div>
+        <p class="step-text">A friendly conversation about your needs, schedule, and how we can help — no pressure.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-title">Care Plan</div>
+        <p class="step-text">A personalised plan built around your goals, routine, and level of support needed.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-title">Care Begins</div>
+        <p class="step-text">Consistent, professional care starts on a schedule that works entirely for you.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-title">Ongoing Review</div>
+        <p class="step-text">Regular check-ins ensure care evolves with your changing needs over time.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div class="contact-section">
+  <div class="contact-inner">
+    <div>
+      <div class="section-eyebrow">Get in Touch</div>
+      <div class="section-heading">Let's have a <em>conversation.</em></div>
+      <p class="section-body">The first step is free — a no-obligation consultation to talk about what you need and how LUBU Calm Care can help.</p>
+      <div class="contact-details">
+        <div class="contact-row">
+          <div class="contact-dot"></div>
+          <div>
+            <div class="contact-label">Caregiver</div>
+            <div class="contact-val">Henrietta Aluko</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-dot"></div>
+          <div>
+            <div class="contact-label">Phone / Text</div>
+            <div class="contact-val">613-777-7858</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-dot"></div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-val">LubuCalmCare@gmail.com</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-dot"></div>
+          <div>
+            <div class="contact-label">Website</div>
+            <div class="contact-val">lubucalmcare.ca</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-dot"></div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-val">Kingston, Ontario & Surrounding Areas</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="contact-cta-box">
+        <div class="cta-eyebrow">No Obligation · No Pressure</div>
+        <div class="cta-heading">Free<br/>Consultation</div>
+        <div class="cta-sub">Call, text, or email anytime.</div>
+        <a href="tel:6137777858" class="cta-number">613-777-7858</a>
+        <a href="mailto:LubuCalmCare@gmail.com" class="cta-email">LubuCalmCare@gmail.com</a>
+        <a href="tel:6137777858" class="cta-btn">Call Now — It's Free</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">LUBU CALM CARE</div>
+  <div class="footer-note">© 2026 LUBU Calm Care · Kingston, Ontario · lubucalmcare.ca<br/>Registered Sole Proprietorship · Business Insured · DSW · PSW</div>
+</footer>
+
+</body>
+</html>
